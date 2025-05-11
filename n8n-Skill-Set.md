@@ -1,1 +1,1 @@
-Welcome to the n8n-SkillSet wiki!
+Welcome to the n8n-Skill Set wiki!
